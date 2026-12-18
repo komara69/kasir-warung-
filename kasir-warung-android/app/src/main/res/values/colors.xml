@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_primary">#0F766E</color>
+    <color name="teal_dark">#115E59</color>
+    <color name="teal_light">#CCFBF1</color>
+    <color name="teal_soft">#F0FDFA</color>
+    <color name="navy_brand">#0F233C</color>
+    <color name="green_brand">#058C42</color>
+    <color name="blue_accent">#0284C7</color>
+    <color name="launcher_bg">#FFFFFF</color>
+    <color name="bg_canvas">#F4F7F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="border_subtle">#E2E8F0</color>
+</resources>

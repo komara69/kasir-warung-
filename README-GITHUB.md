@@ -8,9 +8,8 @@ Alamat awal saat ini disetel ke `https://kasirwarung-id.netlify.app/` pada `app/
 
 ## Upload ke GitHub melalui HP
 
-1. Buat/pilih repository GitHub untuk aplikasi Android (misalnya `kasir-warung-android`).
-2. Ekstrak ZIP ini.
-3. Upload **isi folder `kasir-warung-android`** ke root repository, bukan folder luarnya. Pastikan `app/`, `build.gradle`, `settings.gradle`, `gradle.properties`, dan `.github/` terlihat langsung di halaman utama repository.
+1. Buat/pilih repository GitHub untuk aplikasi Android.
+2. Upload isi proyek ini langsung ke root repository. Pastikan `app/`, `build.gradle`, `settings.gradle`, `gradle.properties`, dan `.github/` terlihat langsung di halaman utama repository.
 4. Buka tab **Actions** dan aktifkan workflow bila diminta.
 5. Pilih **Build Android APK** lalu tekan **Run workflow**.
 6. Setelah proses selesai dengan tanda hijau, buka hasil workflow dan unduh artifact `kasir-warung-apk`.

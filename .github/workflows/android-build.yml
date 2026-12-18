@@ -5,9 +5,9 @@ on:
   push:
     branches: [ main, master ]
     paths:
-      - '**.gradle'
-      - 'gradle.properties'
-      - 'app/**'
+      - 'kasir-warung-android/**/*.gradle'
+      - 'kasir-warung-android/gradle.properties'
+      - 'kasir-warung-android/app/**'
       - '.github/workflows/android-build.yml'
 
 permissions:
@@ -16,6 +16,10 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: kasir-warung-android
+
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
@@ -45,7 +49,7 @@ jobs:
         with:
           name: kasir-warung-apk
           path: |
-            app/build/outputs/apk/debug/*.apk
-            app/build/outputs/apk/release/*.apk
+            kasir-warung-android/app/build/outputs/apk/debug/*.apk
+            kasir-warung-android/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 14

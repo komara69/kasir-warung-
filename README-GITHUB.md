@@ -13,7 +13,7 @@ Alamat awal saat ini disetel ke `https://kasirwarung-id.netlify.app/` pada `app/
 3. Upload seluruh file proyek langsung ke root repository; jangan masukkan file-file tersebut ke dalam folder `kasir-warung-android`. Pastikan `app/`, `build.gradle`, `settings.gradle`, `gradle.properties`, dan `.github/` terlihat langsung di halaman utama repository.
 4. Buka tab **Actions** dan aktifkan workflow bila diminta.
 5. Pilih **Build Android APK** lalu tekan **Run workflow**.
-6. Setelah proses selesai dengan tanda hijau, buka hasil workflow dan unduh artifact `kasir-warung-apk`.
+6. Setelah proses selesai dengan tanda hijau, buka hasil workflow dan unduh artifact `kasir-warung-debug-apk`.
 
 Workflow juga berjalan otomatis ketika ada perubahan yang di-push ke branch `main` atau `master`.
 

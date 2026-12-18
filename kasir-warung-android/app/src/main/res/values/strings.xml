@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kasir Warung</string>
+    <string name="subtitle_app">Aplikasi Kasir Warung</string>
+    <string name="nav_kalkulator">Beranda</string>
+    <string name="nav_kasir">Kasir</string>
+    <string name="nav_tentang">Info</string>
+    <string name="action_refresh">Muat Ulang</string>
+    <string name="action_share">Bagikan</string>
+    <string name="offline_title">Koneksi Terputus</string>
+    <string name="offline_desc">Periksa koneksi internet Anda lalu ketuk tombol coba lagi. Data kasir lokal tetap aman di perangkat.</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="share_text">Cek Kasir Warung — Beranda HPP, Harga Jual, Admin Marketplace, BEP &amp; Kasir.</string>
+</resources>
